@@ -125,7 +125,7 @@ This short list is our opinion, not a ranking by anyone else.
 
 ## How to add one (in Claude)
 
-1. Open the connector's page from the table and choose "Add to Claude", or open Claude's settings and look for Connectors.
+1. Open the connector's page from the table and choose "Add to Claude".
 2. Sign in to the app when it asks, and read what it wants to access.
 3. In a chat, ask in plain words: "What did Anna say about the invoice last week?"
 
