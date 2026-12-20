@@ -142,7 +142,9 @@ Claude's help centre says interactive connectors are available for all users: ht
 
 ## What "new MCP" means
 
-The newest version of the standard came out on 28 July 2026. In plain words: the old version kept one open line between your AI and each app, like a phone call. The new one sends each request on its own, like a text message. That makes connectors simpler to build and run, so more apps can offer one.
+On its own, an AI cannot touch your apps. Every app has its own door for programs, called an API, and every door is different, so each connection used to be custom work. MCP is one standard door in front of all of them: the app shows your AI a menu of what it can do, your AI picks from it, and the app runs it through its own API.
+
+The newest version of the standard came out on 28 July 2026. It made that door simpler to run: each request now stands on its own, with no open session to keep alive.
 Source: https://blog.modelcontextprotocol.io/posts/2026-07-28/
 
 ## Not in this list
